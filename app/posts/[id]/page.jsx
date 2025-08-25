@@ -6,7 +6,7 @@ export default async function id({ params }) {
   const postid = params.id;
   return (
     <div>
-      <h1>hello post here</h1>
+      <h1>hello post next</h1>
       <Suspense>
         <Postdetails postid={postid} />
       </Suspense>
